@@ -1,0 +1,15 @@
+{
+  "test_mape":4.1875434169,
+  "test_mape_ci":[
+    3.4402464564,
+    5.0475005644
+  ],
+  "test_total_error_pct":0.5868676826,
+  "test_mape_holiday":11.6984609282,
+  "test_mape_non_holiday":3.7750941894,
+  "interval_rel":[
+    -0.0808783386,
+    0.0910896313
+  ],
+  "interval_coverage_2025_pct":86.5753424658
+}

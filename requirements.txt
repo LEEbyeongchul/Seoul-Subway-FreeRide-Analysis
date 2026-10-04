@@ -1,0 +1,9 @@
+# Versions used for validation (Python 3.13). numpy 2.5 and pandas 3.0 need Python >= 3.12.
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+xgboost==3.4.1
+lightgbm==4.7.0
+holidays==0.105
+openpyxl==3.1.5
+matplotlib==3.11.2
